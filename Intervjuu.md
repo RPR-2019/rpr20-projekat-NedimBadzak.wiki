@@ -14,3 +14,5 @@
 14. Da li je potrebna neka evidencija radnog vremena i broja uradjenih pregleda šefu smjene/vlasniku?
 15. Imate li neke želje vezane za izgled aplikacije (boje i sl)
 16. Da li u nekoj budućnosti imate u planu da radite aplikaciju i za druge platforme (web, mobitele itd)?
+17. Da li vam je potrebna neka vrsta pretrage unutar aplikacije?
+18. Da li postoji neki primjer aplikacije koja već postoji koja vam se svidja da je imam kao referencu onoga što ste zamislili?
